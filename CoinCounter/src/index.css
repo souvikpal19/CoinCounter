@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #875cf5;
+  --color-primary-light: #a78bfa;
+  --color-primary-dark: #6d3fe0;
+  --color-income: #2ecc71;
+  --color-income-light: rgba(46, 204, 113, 0.15);
+  --color-expense: #e74c3c;
+  --color-expense-light: rgba(231, 76, 60, 0.15);
+  --color-balance: #3b82f6;
+  --color-balance-light: rgba(59, 130, 246, 0.15);
+  --color-surface: #1a1a2e;
+  --color-surface-light: #222240;
+  --color-surface-lighter: #2a2a4a;
+  --color-bg: #0f0f1a;
+  --color-bg-light: #16162b;
+  --color-border: #2a2a4e;
+  --color-text: #e2e8f0;
+  --color-text-secondary: #8b8ba7;
+  --color-text-muted: #64648a;
+  --font-family-sans: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-lighter);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+input, select, textarea {
+  font-family: 'Poppins', sans-serif;
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(26, 26, 46, 0.8), rgba(34, 34, 64, 0.6));
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(135, 92, 245, 0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #875cf5, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.chart-container {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
